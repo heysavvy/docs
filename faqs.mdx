@@ -576,7 +576,7 @@ icon: "question"
     Run `embeddables upgrade`. You can check the current version with `embeddables -v`.
   </Accordion>
   <Accordion title="Can I create a new branch or experiment from the CLI?">
-    You can create new branches with `embeddables branches create` and switch between them with `embeddables branch`. Creating experiments is still done in the Builder; use `embeddables experiments connect` to link an existing experiment to your Embeddable.
+    You can create new branches with `embeddables branches create` and switch between them with `embeddables branch`. You can also create experiments with [`embeddables experiments create`](/cli/commands#experiments) and use `embeddables experiments connect` to link an existing experiment to your Embeddable.
   </Accordion>
   <Accordion title="Why does save say the server has a newer version?">
     Someone (in the Builder or via the CLI) saved a newer version after you last pulled. You can pull the latest with `embeddables pull` and then re-apply your changes, or force-save when the prompt offers it (use with care to avoid overwriting others' work).
