@@ -284,6 +284,10 @@
   },
   "redirects": [
     {
+      "source": "/guides/naming_keys",
+      "destination": "/guides/naming-keys"
+    },
+    {
       "source": "/glossary",
       "destination": "/reference/glossary/glossary"
     },
