@@ -29,6 +29,8 @@ For ways of sending/receiving the data to/from an external source like an API, d
     - For example: `https://mywebsite.com/onboarding?email=ada@lovelace.com`.
     - Make sure that this is the URL when the Embeddable first loads,
       since that's when it will look for URL params.
+    - URL-encode values as usual (e.g. `encodeURIComponent`). Values are decoded
+      once, so a literal `%` should be sent as `%25` (e.g. `?promo=save%2050%25` is saved as `save 50%`).
   </Step>
   <Step title="Set those fields to be URL-controlled">
     - Head to the Embeddable-wide settings

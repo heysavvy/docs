@@ -4,6 +4,12 @@ description: "What we've shipped, when we shipped it"
 icon: "list"
 ---
 
+<Update label="21 December 2026">
+### 🐞 Bug Fixes
+
+- **Literal `%` in URL Keys No Longer Breaks Flow Loading** – URL Key values that contain a literal percent sign, encoded as `%25` (e.g. `?utm_term=Get%20Over%2060%25%20OFF` or `?utm_medium=Website+Visitors+1%25`), are now saved to user data correctly. Before this fix, these values were decoded twice. The second decode threw a `URIError` that stopped the flow from initializing. Values are now decoded once: `+` becomes a space and `%XX` sequences are converted, so `60%25` is stored as `60%`. JSON values are still parsed as before.
+</Update>
+
 <Update label="23 June 2026">
 ### 🔥 Features and Updates
 
