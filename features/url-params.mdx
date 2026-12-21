@@ -25,6 +25,10 @@ icon: "vial"
 | `static_render`       | `static_render`      | `true`                     | Render only the HTML with no interactivity (useful for showing a preview of the Embeddable)                        |
 | `[USER_DATA_KEY]`     | `[USER_DATA_KEY]`    | `[USER_DATA_VALUE]`        | Prefills/forces a certain value in user data (must be an experiment or listed in the allowed URL keys in settings) |
 
+<Tip>
+  Values in `[USER_DATA_KEY]` params are URL-decoded once before they're saved to user data: `+` and `%20` become spaces, and other `%XX` sequences are decoded. To pass a literal `%` character, encode it as `%25` - for example, `?utm_term=60%25%20OFF` is saved as `60% OFF`. Values that are valid JSON (e.g. `{"enabled":true}`, URL-encoded) are parsed into objects, numbers, or booleans.
+</Tip>
+
 <Note>
   The rest of this page is queued up to be completed soon - watch this space!
 </Note>
